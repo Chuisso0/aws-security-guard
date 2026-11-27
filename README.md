@@ -92,10 +92,3 @@ Disparo do evento de teste **`TesteManual`** na função Lambda, retornando **`S
 * **Relatório Estruturado (Amazon S3):** Geração automática do arquivo `audits/audit_20261127_225503.json` dentro do bucket `chuisso-audit` contendo o timestamp UTC, total de falhas e detalhes de cada recurso afetado.
 
 ![Conteúdo do Relatório JSON no S3](images/json-do-arquivo-criado.png)
-
----
-
-## 🚀 5. Próximos Passos (Roadmap)
-- [ ] Adicionar auditoria de instâncias EC2 sem tags obrigatórias de governança (`Environment`, `Owner`).
-- [ ] Implementar remediação automática opcional para revogar regras críticas expostas em grupos não marcados como exceção.
-- [ ] Provisionar toda a infraestrutura como código (IaC) utilizando **Terraform** ou **AWS SAM**.
