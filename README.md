@@ -2,6 +2,8 @@
 
 Projeto *serverless* desenvolvido em **Python (`boto3`)** para auditar continuamente configurações críticas de segurança em **EC2 Security Groups** e **Amazon S3**, armazenando relatórios estruturados em JSON e enviando alertas em tempo real por e-mail via **Amazon SNS**.
 
+> **Contexto do Ambiente:** Este projeto foi desenvolvido e validado no ambiente de laboratório **AWS Academy Learner Lab**, disponibilizado pela faculdade durante o semestre da disciplina de **Infraestrutura e Computação em Nuvem**. Por conta das restrições de governança desse ambiente educacional (que bloqueia a criação de novas roles personalizadas no IAM), a função Lambda utiliza o perfil de execução pré-provisionado **`LabRole`**.
+
 ---
 
 ## 🎯 1. O Problema que o Projeto Resolve
